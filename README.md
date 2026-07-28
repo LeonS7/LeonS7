@@ -1,7 +1,7 @@
-<h1 align="center">Olá! 👋 Eu sou Leonardo Souza</h1>
+<h1 align="center">Olá! 👋 Eu sou Leonardo de Souza</h1>
 
 <h3 align="center">
-Desenvolvedor Backend • Bacharel em Ciência da Computação
+Desenvolvedor Full stack • Bacharel em Ciência da Computação
 </h3>
 
 <p align="center">
